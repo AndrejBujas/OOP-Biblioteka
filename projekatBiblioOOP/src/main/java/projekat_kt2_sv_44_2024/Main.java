@@ -24,11 +24,7 @@ public class Main {
         um.ucitaj();
         
       
-        
-        
-        
-        
-       
+ 
         CenovnikManager cvm = new CenovnikManager(
             dataDir + "cenovnik.txt", 
             dataDir + "stavke_cenovnika.txt",
