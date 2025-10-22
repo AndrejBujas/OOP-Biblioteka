@@ -1,0 +1,5 @@
+Milan|Nikolić|M|05-05-2000|milan@email.com|milan123|Studentska 2|STUDENT|MESECNA|21-10-2025|21-11-2025|0|null|0651234567
+Jovana|Jović|Z|12-08-1995|jovana@email.com|jovana123|Kneza Miloša 10|UCENIK|GODISNJA|19-10-2025|19-11-2025|0|null|0652345678
+Stefan|Stefanović|M|20-12-1975|stefan@email.com|stefan123|Vojvode Stepe 8|PENZIONER|MESECNA|19-10-2025|19-11-2025|1|null|0653456789
+Marija|Matić|Z|18-04-2010|marija@email.com|marija123|Bulevar Oslobođenja 50|DETE|MESECNA|19-10-2025|19-11-2025|0|null|0654567890
+Andrej|Bujas|M|16-02-2006|andrej@email.com|andrej123|ulica 1|STUDENT|MESECNA|21-10-2025|21-11-2025|0|null|12345677

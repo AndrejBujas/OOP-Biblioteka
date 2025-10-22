@@ -1,0 +1,1 @@
+Petar|Petrović|M|01-01-1980|admin|admin123|Bulevar Kralja Aleksandra 73|MASTER|10|60000|2400.0|0641234567

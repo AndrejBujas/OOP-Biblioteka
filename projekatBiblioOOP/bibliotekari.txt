@@ -1,0 +1,3 @@
+Marko|Marković|M|15-03-1985|bibliotekar1|biblio123|Kralja Petra 15|VSS|5|45000|900.0|0642345678
+Ana|Anić|Z|22-07-1990|bibliotekar2|biblio456|Maksima Gorkog 5|BACHELOR|3|50000|600.0|0643456789
+Jelena|Jovanović|Z|10-11-1988|bibliotekar3|biblio789|Cara Dušana 20|VSS|4|47000|752.0|0644567890

@@ -1,0 +1,7 @@
+1001|Ana Karenjina|Lav Tolstoj|Roman|IZDATA
+1002|Zločin i Kazna|Fjodor Dostojevski|Klasika|IZDATA
+1003|1984|Džordž Orvel|Distopija|DOSTUPNA
+1004|Gospodar Prstenova|J.R.R. Tolkin|Fantazija|DOSTUPNA
+1005|Harry Potter i Kamen Mudrosti|J.K. Rowling|Fantazija|DOSTUPNA
+1006|Na Drini Ćuprija|Ivo Andrić|Istorijski Roman|DOSTUPNA
+1007|Mali Zabavnik|Politika|Informativna|IZDATA
